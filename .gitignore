@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+install/
+log/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ROS2 specific
+*.pyc
+__pycache__/
+
+# Compiled objects
+*.o
+*.so
+*.a
+
+# CSV output files
+*.csv
+
+# Backup files
+*.bak
+*.orig
